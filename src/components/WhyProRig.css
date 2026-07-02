@@ -1,0 +1,56 @@
+.why-section { background: var(--bg-soft); padding: 0 0 6rem; }
+
+.why-numbers {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--border); background: var(--surface);
+}
+.why-number {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 2.5rem 1rem; gap: 0.4rem;
+  border-right: 1px solid var(--border);
+}
+.why-number:last-child { border-right: none; }
+.why-number strong {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.8rem; font-weight: 900; color: var(--orange);
+  line-height: 1; letter-spacing: -1px;
+}
+.why-number span {
+  font-size: 0.72rem; color: var(--muted);
+  letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500;
+}
+
+.why-inner {
+  display: grid; grid-template-columns: 1fr 1.6fr;
+  gap: 5rem; align-items: start; max-width: 1200px;
+  margin: 0 auto; padding: 5rem 4rem 0;
+}
+.why-desc {
+  font-size: 0.92rem; color: var(--muted); line-height: 1.8; margin-bottom: 2rem;
+}
+.reasons-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+}
+.reason-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 4px; padding: 1.5rem; cursor: pointer;
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+.reason-card:hover { box-shadow: 0 0 24px var(--orange-glow); }
+.reason-icon { font-size: 1.6rem; display: block; margin-bottom: 0.75rem; }
+.reason-card h3 {
+  font-family: 'Barlow Condensed', sans-serif; font-size: 1rem;
+  font-weight: 800; color: var(--white); text-transform: uppercase;
+  letter-spacing: 0.06em; margin-bottom: 0.4rem;
+}
+.reason-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.65; }
+
+@media (max-width: 900px) {
+  .why-numbers { grid-template-columns: repeat(2, 1fr); }
+  .why-number:nth-child(2) { border-right: none; }
+  .why-inner { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem 0; }
+}
+@media (max-width: 500px) {
+  .reasons-grid { grid-template-columns: 1fr; }
+  .why-numbers { grid-template-columns: repeat(2, 1fr); }
+}

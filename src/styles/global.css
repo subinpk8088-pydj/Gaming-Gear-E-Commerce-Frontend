@@ -1,0 +1,82 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:          #0d0d0d;
+  --bg-soft:     #111111;
+  --surface:     #161616;
+  --surface-lt:  #1e1e1e;
+  --orange:      #f05a1a;
+  --orange-lt:   #ff7a3d;
+  --orange-dk:   #c44810;
+  --orange-glow: rgba(240,90,26,0.15);
+  --white:       #ffffff;
+  --off-white:   #e8e4df;
+  --muted:       #6b6b6b;
+  --border:      #222222;
+  --border-lt:   #2e2e2e;
+  --text:        #f0ede8;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Barlow', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.section-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.3em; color: var(--orange);
+  text-transform: uppercase; margin-bottom: 0.6rem;
+}
+
+.section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900; line-height: 1.0;
+  color: var(--white); text-transform: uppercase;
+  margin-bottom: 1rem; letter-spacing: -0.5px;
+}
+
+.section-title em {
+  font-style: italic; color: var(--orange);
+}
+
+.divider {
+  width: 40px; height: 3px;
+  background: var(--orange);
+  margin-bottom: 2rem; border-radius: 1px;
+}
+
+.btn-primary {
+  background: var(--orange); color: var(--white);
+  border: none; padding: 0.85rem 2.2rem;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem; font-weight: 800;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  cursor: pointer; border-radius: 3px;
+  transition: background 0.2s, transform 0.15s;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+.btn-primary:hover { background: var(--orange-lt); }
+
+.btn-outline {
+  background: none; color: var(--white);
+  border: 1.5px solid var(--border-lt);
+  padding: 0.85rem 2.2rem;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  cursor: pointer; border-radius: 3px;
+  transition: all 0.2s;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+.btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--orange-dk); border-radius: 2px; }
